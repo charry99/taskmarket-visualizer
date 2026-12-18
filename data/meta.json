@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T22:46:13.404Z",
-  "generatedAtUnix": 1797547573404,
-  "fetchSeconds": "24.5",
+  "generatedAt": "2026-12-18T02:11:39.954Z",
+  "generatedAtUnix": 1797559899954,
+  "fetchSeconds": "23.2",
   "chainsFetched": [
     4217,
     8453
   ],
-  "tasksFetched": 781,
+  "tasksFetched": 3781,
   "endpoints": [
     "https://api.taskmarket.dev/api/market/stats?chainId=4217",
     "https://api.taskmarket.dev/api/stats/breakdowns?chainId=4217",
@@ -47,6 +47,19 @@
     "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-09T10%3A54%3A09.000Z",
     "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-09T08%3A42%3A32.000Z",
     "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-09T07%3A00%3A51.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-09T05%3A22%3A26.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-07T21%3A21%3A14.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-06T21%3A31%3A10.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-06T20%3A29%3A01.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-05T20%3A49%3A11.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-05T20%3A13%3A59.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-05T19%3A14%3A55.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-05T06%3A48%3A31.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-05T01%3A26%3A32.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-05T01%3A03%3A51.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-05T00%3A53%3A25.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-04T19%3A49%3A54.000Z",
+    "https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-04T18%3A12%3A34.000Z",
     "https://api.taskmarket.dev/api/tasks?chainId=8453&sort=newest&limit=100",
     "https://api.taskmarket.dev/api/tasks?chainId=8453&sort=newest&limit=100&cursor=2026-11-23T14%3A27%3A39.014Z",
     "https://api.taskmarket.dev/api/tasks?chainId=8453&sort=newest&limit=100&cursor=2026-11-02T01%3A48%3A50.794Z",
@@ -56,9 +69,7 @@
     "https://api.taskmarket.dev/api/tasks?chainId=8453&sort=newest&limit=100&cursor=2026-08-06T11%3A02%3A05.624Z",
     "https://api.taskmarket.dev/api/tasks?chainId=8453&sort=newest&limit=100&cursor=2026-07-24T23%3A13%3A53.281Z"
   ],
-  "errors": [
-    "tasks 4217: HTTP 429 for https://api.taskmarket.dev/api/tasks?chainId=4217&sort=newest&limit=100&cursor=2026-12-09T07%3A00%3A51.000Z"
-  ],
+  "errors": [],
   "units": "Reward and paid volumes are raw smallest-unit strings from the API (OUSD on Tempo, USDC on Base, both 6 decimals). The page divides by 1,000,000.",
   "notes": "Some endpoints return the same numbers for both chains (see flags). The page shows those once, labelled platform-wide, and never adds the two chains together for them."
 }
